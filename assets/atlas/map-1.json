@@ -1,0 +1,193 @@
+{
+  "frames": {
+    "bld_res_b_lights_3.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_b_lights_4.png": {
+      "frame": {
+        "x": 646,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_b_roof.png": {
+      "frame": {
+        "x": 1290,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_body.png": {
+      "frame": {
+        "x": 2,
+        "y": 646,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_lights_1.png": {
+      "frame": {
+        "x": 646,
+        "y": 646,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_lights_2.png": {
+      "frame": {
+        "x": 1290,
+        "y": 646,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_lights_3.png": {
+      "frame": {
+        "x": 2,
+        "y": 1290,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_lights_4.png": {
+      "frame": {
+        "x": 646,
+        "y": 1290,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_c_roof.png": {
+      "frame": {
+        "x": 1290,
+        "y": 1290,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "image": "map-1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1932,
+      "h": 1932
+    },
+    "scale": "2"
+  }
+}

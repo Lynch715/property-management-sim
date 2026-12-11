@@ -1,0 +1,193 @@
+{
+  "frames": {
+    "bld_res_detail_1.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_detail_2.png": {
+      "frame": {
+        "x": 646,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_detail_3.png": {
+      "frame": {
+        "x": 1290,
+        "y": 2,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_res_scaffold.png": {
+      "frame": {
+        "x": 2,
+        "y": 646,
+        "w": 640,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 640
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 640
+      }
+    },
+    "bld_service_center.png": {
+      "frame": {
+        "x": 646,
+        "y": 646,
+        "w": 640,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 512
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 512
+      }
+    },
+    "bldg_villa_a.png": {
+      "frame": {
+        "x": 1290,
+        "y": 646,
+        "w": 640,
+        "h": 464
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 464
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 464
+      }
+    },
+    "bldg_villa_b.png": {
+      "frame": {
+        "x": 2,
+        "y": 1290,
+        "w": 640,
+        "h": 464
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 464
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 464
+      }
+    },
+    "bldg_walkup_a.png": {
+      "frame": {
+        "x": 646,
+        "y": 1290,
+        "w": 640,
+        "h": 464
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 464
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 464
+      }
+    },
+    "bldg_walkup_b.png": {
+      "frame": {
+        "x": 1290,
+        "y": 1290,
+        "w": 640,
+        "h": 464
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 640,
+        "h": 464
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 464
+      }
+    }
+  },
+  "meta": {
+    "image": "map-2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1932,
+      "h": 1756
+    },
+    "scale": "2"
+  }
+}
